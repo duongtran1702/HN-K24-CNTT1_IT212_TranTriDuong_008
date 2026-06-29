@@ -1,7 +1,7 @@
 # BÁO CÁO BÀI THI HACKATHON AI - ĐỀ DE008
 
-*   **Thí sinh:** Nguyễn Văn A
-*   **Mã số sinh viên:** RE12345
+*   **Thí sinh:** Trần Trí Dương
+*   **Mã số sinh viên:** PTIT1702
 *   **Đề thi:** DE008 (Quản lý kho hàng & Bảo mật & Thiết kế HealthCare Plus)
 
 ---
